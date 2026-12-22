@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stany Biaya — Développeur Web FullStack | Étudiant en Informatique et Gestion</title>
+  <meta name="description" content="Portfolio de Stany Biaya, développeur informatique et étudiant en Informatique et Gestion à Kinshasa (RDC). Sites web, applications de gestion, applications mobiles et formation en informatique.">
+  <meta name="author" content="Stany Biaya">
+  <meta name="theme-color" content="#030a1c">
+
+  <!-- Open Graph / réseaux sociaux
+       À FAIRE après publication : remplacez VOTRE-UTILISATEUR (og:url et og:image doivent être des URL absolues). -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Stany Biaya — Portfolio">
+  <meta property="og:title" content="Stany Biaya — Développeur Web FullStack">
+  <meta property="og:description" content="Sites web, applications de gestion et applications mobiles. Étudiant en Informatique et Gestion, Kinshasa (RDC).">
+  <meta property="og:url" content="https://VOTRE-UTILISATEUR.github.io/portfolio/">
+  <meta property="og:image" content="https://VOTRE-UTILISATEUR.github.io/portfolio/assets/images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stany Biaya — Développeur Web FullStack">
+  <meta name="twitter:description" content="Sites web, applications de gestion et applications mobiles. Kinshasa (RDC).">
+
+  <!-- Données structurées (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Stany Biaya",
+    "jobTitle": "Développeur Web FullStack",
+    "description": "Étudiant en Informatique et Gestion, développeur web FullStack et enseignant en formation.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kinshasa",
+      "addressCountry": "CD"
+    }
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061129'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%234da3ff'%3ESB%3C/text%3E%3C/svg%3E">
+
+  <!-- Thème : appliqué avant l'affichage pour éviter tout clignotement -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') d.setAttribute('data-theme', saved);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Polices et icônes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <noscript>
+    <style>.loader{display:none!important}</style>
+  </noscript>
+</head>
+<body>
+
+  <!-- Écran de chargement -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">SB<span>.</span></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="header">
+    <div class="container nav">
+      <a href="#accueil" class="brand" aria-label="Stany Biaya — retour à l'accueil">
+        <span class="brand-mark">SB</span>
+        <span class="brand-name">Stany Biaya</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline nav-cta">Me contacter</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Changer de thème">
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ACCUEIL ============ -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="grid-lines"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Kinshasa · République démocratique du Congo</p>
+          <h1 id="hero-title" class="reveal" style="--d:.08s">Stany Biaya</h1>
+          <p class="hero-role reveal" style="--d:.16s">
+            <span class="hero-role-prefix">Je suis</span>
+            <span class="typed-wrap"><span id="typed" data-roles="Développeur informatique|Étudiant en Informatique et Gestion|Enseignant en formation">Développeur informatique</span><span class="caret" aria-hidden="true"></span></span>
+          </p>
+          <p class="hero-intro reveal" style="--d:.24s">
+            Je conçois des sites web, des applications de gestion et des applications mobiles, avec une approche
+            qui allie informatique et gestion, au service de la transformation numérique en RDC.
+          </p>
+          <div class="hero-actions reveal" style="--d:.32s">
+            <a href="#projets" class="btn btn-primary"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Découvrir mes projets</a>
+            <a href="assets/documents/CV.pdf" class="btn btn-outline" download="CV-Stany-Biaya.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i> Télécharger mon CV</a>
+          </div>
+          <ul class="social-row reveal" style="--d:.4s" aria-label="Réseaux sociaux">
+            <li><a href="#" data-config="github" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+            <li><a href="#" data-config="linkedin" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+            <li><a href="#" data-config="facebook" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+            <li><a href="#" data-config="whatsapp" class="social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-photo reveal" style="--d:.2s">
+          <div class="photo-frame">
+            <!-- Remplacez assets/images/profile.jpg par votre photo (format portrait 4:5 conseillé) -->
+            <img id="profile-img" src="assets/images/stany.jpeg" width="800" height="1000" alt="Portrait de Stany Biaya" fetchpriority="high">
+            <div class="photo-fallback" aria-hidden="true">SB</div>
+          </div>
+          <div class="float-chip chip-a"><i class="fa-solid fa-code" aria-hidden="true"></i> Développement</div>
+          <div class="float-chip chip-b"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Formation</div>
+        </div>
+      </div>
+
+      <a href="#apropos" class="scroll-hint" aria-label="Descendre vers la section À propos"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section" id="apropos" aria-labelledby="apropos-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">À propos</p>
+          <h2 id="apropos-title">Entre technique et gestion</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Je m'appelle <strong>Stany Biaya</strong>, étudiant en Informatique et Gestion à Kinshasa, en République
+              démocratique du Congo. Mon parcours se situe au croisement de deux univers : la technique, pour concevoir
+              des applications, et la gestion, pour comprendre les besoins réels des organisations.
+            </p>
+            <p>
+              L'informatique est pour moi une passion avant d'être un métier. J'aime transformer un besoin concret en
+              application utile, qu'il s'agisse d'un site web, d'un logiciel de gestion ou d'une application mobile.
+            </p>
+            <p>
+              Je me forme également à l'enseignement : transmettre ce que j'apprends consolide mes connaissances et
+              aide d'autres personnes à franchir le pas du numérique.
+            </p>
+            <p>
+              Mon ambition est de participer à la transformation numérique en RDC, en développant des solutions
+              adaptées à notre contexte et en contribuant à former la prochaine génération.
+            </p>
+          </div>
+
+          <ul class="about-cards grid-stagger">
+            <li class="card reveal">
+              <span class="icon-tile"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+              <h3>Parcours académique</h3>
+              <p>Études en Informatique et Gestion, pour allier maîtrise technique et compréhension des organisations.</p>
+            </li>
+            <li class="card reveal">
+              <span class="icon-tile"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+              <h3>Développement d'applications</h3>
+              <p>Web, logiciel et mobile : concevoir des outils concrets qui répondent à un vrai besoin.</p>
+            </li>
+            <li class="card reveal">
+              <span class="icon-tile"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span>
+              <h3>Enseignement</h3>
+              <p>Transmettre les connaissances et accompagner les débutants dans leur découverte de l'informatique.</p>
+            </li>
+            <li class="card reveal">
+              <span class="icon-tile"><i class="fa-solid fa-earth-africa" aria-hidden="true"></i></span>
+              <h3>Transformation numérique</h3>
+              <p>Contribuer à la modernisation numérique des écoles, des entreprises et des services en RDC.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============
+         Pour afficher une barre de niveau sur une compétence, ajoutez data-level="NOMBRE" (0 à 100)
+         sur la balise <li class="skill"> concernée. Sans cet attribut, aucune barre n'est affichée. -->
+    <section class="section section-alt" id="competences" aria-labelledby="competences-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Compétences</p>
+          <h2 id="competences-title">Technologies et outils</h2>
+        </header>
+
+        <div class="skills-grid grid-stagger">
+
+          <article class="card skill-card reveal">
+            <header class="skill-head">
+              <span class="icon-tile"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+              <h3>Développement web</h3>
+            </header>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></span><span class="skill-name">HTML5</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span><span class="skill-name">CSS3</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span><span class="skill-name">JavaScript</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-php" aria-hidden="true"></i></span><span class="skill-name">PHP</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i></span><span class="skill-name">Bootstrap</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><span class="skill-name">MySQL</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <header class="skill-head">
+              <span class="icon-tile"><i class="fa-solid fa-terminal" aria-hidden="true"></i></span>
+              <h3>Développement logiciel</h3>
+            </header>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></span><span class="skill-name">Python</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-java" aria-hidden="true"></i></span><span class="skill-name">Java</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span><span class="skill-name">Programmation orientée objet</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <header class="skill-head">
+              <span class="icon-tile"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span>
+              <h3>Développement mobile</h3>
+            </header>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-react" aria-hidden="true"></i></span><span class="skill-name">React Native</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-cube" aria-hidden="true"></i></span><span class="skill-name">Expo</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span><span class="skill-name">Flutter</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <header class="skill-head">
+              <span class="icon-tile"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
+              <h3>Outils</h3>
+            </header>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span><span class="skill-name">Visual Studio Code</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span><span class="skill-name">Git et GitHub</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></span><span class="skill-name">WampServer</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></span><span class="skill-name">NetBeans</span></li>
+              <li class="skill"><span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><span class="skill-name">MySQL</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============
+         Les six cartes sont des EXEMPLES MODIFIABLES : aucun lien n'est renseigné.
+         Un lien href="#" est automatiquement affiché comme « à compléter ». -->
+    <section class="section" id="projets" aria-labelledby="projets-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Réalisations</p>
+          <h2 id="projets-title">Mes projets</h2>
+          <p class="section-sub">Exemples de projets à personnaliser : titre, description, captures d'écran et liens à compléter.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" class="filter" data-filter="gestion" aria-pressed="false">Gestion</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+        </div>
+
+        <div class="projects-grid grid-stagger" id="projects-grid">
+
+          <!-- Projet 1 -->
+          <article class="card project-card reveal" data-category="gestion">
+            <div class="project-media">
+              <!-- Pour une vraie capture : remplacez le bloc ci-dessous par
+                   <img src="assets/images/projet-1.jpg" alt="Capture d'écran du projet" loading="lazy"> -->
+              <img src="assets/images/partie.png" alt="Capture d'Ecran">
+              
+            </div>
+            <div class="project-body">
+              <h3>Application de gestion scolaire</h3>
+              <p>Application destinée à gérer les élèves, les classes, les enseignants et le suivi des résultats d'un établissement scolaire.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>Bootstrap</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="card project-card reveal" data-category="gestion">
+            <div class="project-media">
+              <img src="assets/images/images (3).jpeg" alt="Capture d'Ecran">
+            </div>
+            <div class="project-body">
+              <h3>Gestion des inscriptions et paiements scolaires</h3>
+              <p>Plateforme permettant d'enregistrer les inscriptions, de suivre les frais scolaires et de consulter l'état des paiements.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="card project-card reveal" data-category="gestion">
+            <div class="project-media">
+              <img src="assets/images/profile.jpg" alt="Capture d'Ecran">
+            </div>
+            <div class="project-body">
+              <h3>Application de gestion des PME</h3>
+              <p>Outil de gestion destiné aux petites et moyennes entreprises : clients, stocks, ventes et suivi de l'activité.</p>
+              <ul class="tags"><li>Java</li><li>MySQL</li><li>NetBeans</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="card project-card reveal" data-category="gestion">
+            <div class="project-media">
+              <img src="assets/images/images (4).jpeg" alt="Capture d'Ecran">
+            </div>
+            <div class="project-body">
+              <h3>Application de gestion financière</h3>
+              <p>Application de suivi des recettes, des dépenses et des rapports financiers pour faciliter la prise de décision.</p>
+              <ul class="tags"><li>Python</li><li>MySQL</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 5 -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-media">
+             <img src="assets/images/images.jpeg" alt="Capture d'Ecran">
+            </div>
+            <div class="project-body">
+              <h3>Projets de développement web</h3>
+              <p>Sites vitrines et applications web responsives réalisés avec les technologies du web moderne.</p>
+              <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 6 -->
+          <article class="card project-card reveal" data-category="mobile">
+            <div class="project-media">
+              <img src="assets/images/partie.png" alt="Capture d'Ecran">
+            </div>
+            <div class="project-body">
+              <h3>Projets d'applications mobiles</h3>
+              <p>Applications mobiles multiplateformes conçues pour Android et iOS.</p>
+              <ul class="tags"><li>React Native</li><li>Expo</li><li>Flutter</li></ul>
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm project-link"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le projet</a>
+                <a href="#" class="btn btn-ghost btn-sm project-link"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============
+         Remplacez les textes entre crochets [ … ] par vos dates et établissements. -->
+    <section class="section section-alt" id="parcours" aria-labelledby="parcours-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Parcours</p>
+          <h2 id="parcours-title">Formation et expériences</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+            <div class="card timeline-card">
+              <p class="timeline-date">[2024 à 2027]</p>
+              <h3>Études en Informatique et Gestion</h3>
+              <p class="timeline-place">[Institut Superieur et Technique] · Kinshasa</p>
+              <p>Formation alliant bases de l'informatique, programmation et notions de gestion des organisations.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-certificate"></i></span>
+            <div class="card timeline-card">
+              <p class="timeline-date">[Juillet 2024 à Août 2024]</p>
+              <h3>Formations complémentaires en Développement Desktop</h3>
+              <p class="timeline-place">[BMS ACADEMIA (UNIKIN)]</p>
+              <p>Certifications, cours en ligne ou ateliers suivis pour renforcer mes compétences techniques.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-chalkboard-user"></i></span>
+            <div class="card timeline-card">
+              <p class="timeline-date">[Septembre 2026]</p>
+              <h3>Enseignant en formation</h3>
+              <p class="timeline-place">[COMPLEXE SCOLAIRE PRINCE MWINYI]</p>
+              <p>Expérience dans l'enseignement et la transmission des connaissances.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+            <div class="card timeline-card">
+              <p class="timeline-date">[2025 à nos jours]</p>
+              <h3>Développeur Web FullStack</h3>
+              <p class="timeline-place">[Contexte : projets personnels, académiques ou professionnels]</p>
+              <p>Conception et développement d'applications web, logicielles et mobiles.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Services</p>
+          <h2 id="services-title">Ce que je peux faire pour vous</h2>
+        </header>
+
+        <div class="services-grid grid-stagger">
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+            <h3>Création de sites web</h3>
+            <p>Sites vitrines et pages professionnelles, modernes et adaptés à tous les écrans.</p>
+          </article>
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+            <h3>Applications de gestion</h3>
+            <p>Outils sur mesure pour gérer une école, une entreprise ou une activité au quotidien.</p>
+          </article>
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+            <h3>Conception de bases de données</h3>
+            <p>Modélisation et structuration des données pour des applications fiables et évolutives.</p>
+          </article>
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+            <h3>Applications informatiques</h3>
+            <p>Développement de logiciels et d'applications adaptés à un besoin précis.</p>
+          </article>
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-hands-holding-circle" aria-hidden="true"></i></span>
+            <h3>Accompagnement et initiation</h3>
+            <p>Un accompagnement pas à pas pour découvrir l'informatique et ses outils.</p>
+          </article>
+          <article class="card service-card reveal">
+            <span class="icon-tile"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span>
+            <h3>Formation en informatique</h3>
+            <p>Sessions de formation pour particuliers, étudiants et équipes, adaptées à chaque niveau.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============
+         Vos coordonnées se configurent dans assets/js/script.js (objet CONFIG). -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Travaillons ensemble</h2>
+          <p class="section-sub">Un projet, une question ou une demande de formation ? Écrivez-moi.</p>
+        </header>
+
+        <div class="contact-grid">
+          <ul class="contact-list grid-stagger">
+            <li class="reveal">
+              <a href="#" data-config="email" class="card contact-card">
+                <span class="icon-tile"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                <span class="contact-label">E-mail</span>
+                <span class="contact-value">stanybiayamoke@gmail.com</span>
+              </a>
+            </li>
+            <li class="reveal">
+              <a href="#" data-config="whatsapp" class="card contact-card">
+                <span class="icon-tile"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">+243991956592</span>
+              </a>
+            </li>
+            <li class="reveal">
+              <a href="#" data-config="github" class="card contact-card">
+                <span class="icon-tile"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">https//monGithub.com</span>
+              </a>
+            </li>
+            <li class="reveal">
+              <a href="#" data-config="linkedin" class="card contact-card">
+                <span class="icon-tile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Pas disponible</span>
+              </a>
+            </li>
+            <li class="reveal">
+              <a href="#" data-config="facebook" class="card contact-card">
+                <span class="icon-tile"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                <span class="contact-label">Facebook</span>
+                <span class="contact-value">Stany Dev</span>
+              </a>
+            </li>
+          </ul>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <h3>Envoyer un message</h3>
+
+            <div class="field">
+              <label for="cf-name">Nom</label>
+              <input type="text" id="cf-name" name="name" autocomplete="name" required aria-describedby="cf-name-error">
+              <p class="field-error" id="cf-name-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="cf-email">Adresse e-mail</label>
+              <input type="email" id="cf-email" name="email" autocomplete="email" required aria-describedby="cf-email-error">
+              <p class="field-error" id="cf-email-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="cf-subject">Sujet</label>
+              <input type="text" id="cf-subject" name="subject" required aria-describedby="cf-subject-error">
+              <p class="field-error" id="cf-subject-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required aria-describedby="cf-message-error"></textarea>
+              <p class="field-error" id="cf-message-error" role="alert"></p>
+            </div>
+
+            <!-- Champ piège anti-spam : doit rester vide -->
+            <div class="hp" aria-hidden="true">
+              <label for="cf-website">Ne pas remplir</label>
+              <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="cf-submit"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Envoyer le message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Stany Biaya · Kinshasa, RDC</p>
+      <ul class="social-row" aria-label="Réseaux sociaux">
+        <li><a href="#" data-config="github" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+        <li><a href="#" data-config="linkedin" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+        <li><a href="#" data-config="facebook" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+        <li><a href="#" data-config="whatsapp" class="social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Retour en haut de la page"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
